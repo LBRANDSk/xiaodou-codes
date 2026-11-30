@@ -1,7 +1,31 @@
 {
-  "lastUpdated": "2026-11-30 21:06 北京时间",
-  "lastSinceId": "2127387202938339600",
+  "lastUpdated": "2026-11-30 21:31 北京时间",
+  "lastSinceId": "2127393161156977095",
   "codes": [
+    {
+      "code": "M-HHTKDD",
+      "postId": "2127393161156977095",
+      "author": "yu20341365",
+      "postUrl": "https://x.com/yu20341365/status/2127393161156977095",
+      "postedAt": "2026-11-30 21:23:49 北京时间",
+      "postedAtUtc": "2026-11-30T13:23:49.000Z",
+      "replyCount": 0,
+      "status": "maybe_available",
+      "officialUrl": "https://activity.doubao.com/ug/invite-share/M-HHTKDD",
+      "note": "官方邀请页 https://activity.doubao.com/ug/invite-share/M-HHTKDD",
+      "expires": "2026-12-02 21:21"
+    },
+    {
+      "code": "HHTKDD",
+      "postId": "2127393161156977095",
+      "author": "yu20341365",
+      "postUrl": "https://x.com/yu20341365/status/2127393161156977095",
+      "postedAt": "2026-11-30 21:23:49 北京时间",
+      "postedAtUtc": "2026-11-30T13:23:49.000Z",
+      "replyCount": 0,
+      "status": "maybe_available",
+      "expires": "2026-12-02 21:21"
+    },
     {
       "code": "QT82XK",
       "postId": "2127387202938339600",
