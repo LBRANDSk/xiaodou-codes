@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01 00:31 北京时间",
+  "lastUpdated": "2026-12-01 00:41 北京时间",
   "lastSinceId": "2127438275610869785",
   "codes": [
     {
@@ -9,8 +9,8 @@
       "postUrl": "https://x.com/nowXono/status/2127438275610869785",
       "postedAt": "2026-12-01 00:23:05 北京时间",
       "postedAtUtc": "2026-11-30T16:23:05.000Z",
-      "replyCount": 0,
-      "status": "maybe_available",
+      "replyCount": 1,
+      "status": "maybe_used",
       "expires": "2026-12-03 00:21"
     },
     {
