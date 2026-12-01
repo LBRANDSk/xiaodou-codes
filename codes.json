@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-01 11:56 北京时间",
-  "lastSinceId": "2127611614866346023",
+  "lastUpdated": "2026-12-01 12:01 北京时间",
+  "lastSinceId": "2127611896375484635",
   "codes": [
     {
       "code": "UUXQZ7",
@@ -9,8 +9,8 @@
       "postUrl": "https://x.com/y8367957449401/status/2127611614866346023",
       "postedAt": "2026-12-01 11:51:52 北京时间",
       "postedAtUtc": "2026-12-01T03:51:52.000Z",
-      "replyCount": 0,
-      "status": "maybe_available",
+      "replyCount": 1,
+      "status": "maybe_used",
       "expires": "2026-12-03 11:48"
     },
     {
@@ -44,8 +44,8 @@
       "postUrl": "https://x.com/KhoaMinh88704/status/2127609566032695718",
       "postedAt": "2026-12-01 11:43:44 北京时间",
       "postedAtUtc": "2026-12-01T03:43:44.000Z",
-      "replyCount": 0,
-      "status": "maybe_available"
+      "replyCount": 1,
+      "status": "maybe_used"
     },
     {
       "code": "MDSLHC",
