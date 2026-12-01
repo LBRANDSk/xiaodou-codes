@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01 19:21 北京时间",
+  "lastUpdated": "2026-12-01 19:56 北京时间",
   "lastSinceId": "2127718728515088886",
   "codes": [
     {
@@ -55,8 +55,8 @@
       "postUrl": "https://x.com/pgy1k/status/2127674907219923279",
       "postedAt": "2026-12-01 16:03:22 北京时间",
       "postedAtUtc": "2026-12-01T08:03:22.000Z",
-      "replyCount": 0,
-      "status": "maybe_available",
+      "replyCount": 1,
+      "status": "maybe_used",
       "expires": "2026-12-02 17:57"
     },
     {
